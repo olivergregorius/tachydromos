@@ -42,9 +42,9 @@ data:
       args   = /etc/dovecot/dovecot-ldap.conf
     }
   10-logging.conf.j2: |
-    log_path       = /dev/null
-    info_log_path  = /dev/null
-    debug_log_path = /dev/null
+    log_path       = /dev/stderr
+    info_log_path  = /dev/stdout
+    debug_log_path = /dev/stdout
     auth_debug     = no
   10-mail.conf.j2: |
     mail_home             = /srv/dovecot/mailboxes/%d/%n
